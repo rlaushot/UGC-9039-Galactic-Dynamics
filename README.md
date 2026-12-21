@@ -22,6 +22,13 @@ The project was completed as part of AST 4762C: Astronomical Data Analysis at th
 - Estimated the enclosed dynamical mass as a function of galactocentric radius.
 - Compared the radial mass distribution with the observed continuum light profile.
 
+## Project Files
+
+- [Research Paper](project_reeselaushot_paper.pdf)
+- [Main Analysis Script](project_reeselaushot.py)
+- [Supporting Python Functions](project_functions.py)
+- [Results and Figures](output/)
+
 ## Computational Tools
 
 - Python
