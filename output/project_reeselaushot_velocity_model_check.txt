@@ -1,0 +1,4 @@
+# degree residual_scatter_km_s leave_one_out_prediction_RMS_km_s
+3 33.136601 35.662885
+4 33.324353 37.926150
+5 24.930861 29.575907

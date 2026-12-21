@@ -1,0 +1,3 @@
+# side anchor_kpc outer_kpc measured_kms predicted_kms prediction_error_kms difference_kms difference_error_kms standardized_difference
+-1.000000 15.391460 25.652433 284.483486 230.173899 25.710785 54.309587 41.941373 1.294893
+1.000000 15.391460 27.362595 259.898817 176.279282 24.877839 83.619535 41.435989 2.018041

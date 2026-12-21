@@ -1,0 +1,4 @@
+# quadratic coefficients: wavelength_A = a*x_pixel**2 + b*x_pixel + c
+-2.791325290808522921e-06
+6.588467368635119170e-01
+6.506426609431227917e+03
